@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>2026-12-31 互联网洞察日报</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--text-1:#111827;--text-2:#6b7280;--text-3:#9ca3af;--green:#10b981;--purple:#8b5cf6;--blue:#3b82f6;--red:#ef4444;--orange:#f59e0b;--pink:#ec4899;--r:12px;--shadow:0 2px 8px rgba(0,0,0,.06)}
+.dark{--bg:#0f172a;--card:#1e293b;--text-1:#f1f5f9;--text-2:#94a3b8;--text-3:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--text-1);line-height:1.5}
+a{color:var(--purple);text-decoration:none}
+.header{background:linear-gradient(135deg,#059669,#7c3aed 60%,#2563eb);padding:24px;position:relative}
+.dark .header{background:linear-gradient(135deg,#065f46,#4c1d95 60%,#1e3a5f)}
+.header-inner{max-width:960px;margin:auto;position:relative;z-index:1}
+.nav-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.back-link{color:rgba(255,255,255,.8);font-size:13px;display:flex;align-items:center;gap:6px}
+.back-link:hover{color:#fff}
+.date-badge{font-size:28px;font-weight:800;color:#fff}
+.date-sub{font-size:14px;color:rgba(255,255,255,.75);margin-top:4px}
+.nav-btns{display:flex;gap:8px}
+.nav-btn{padding:6px 14px;border-radius:20px;background:rgba(255,255,255,.2);color:#fff;font-size:12px}
+.nav-btn:hover{background:rgba(255,255,255,.35)}
+.main{max-width:960px;margin:20px auto;padding:0 16px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.card-head{padding:12px 16px;font-size:14px;font-weight:700;border-bottom:1px solid var(--bg)}
+.card-body{padding:16px}
+.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.news-cat-head{font-size:13px;font-weight:700;padding:8px 0 4px;display:flex;align-items:center;gap:6px;grid-column:1/-1}
+.news-item{background:var(--bg);border-radius:10px;padding:12px}
+.ni-top{display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.ni-hot{font-size:10px;padding:1px 6px;border-radius:3px;background:var(--red);color:#fff;font-weight:600}
+.ni-co{font-size:10px;padding:1px 6px;border-radius:3px;font-weight:600}
+.co-bd{background:#fef2f2;color:#dc2626}.co-tx{background:#eff6ff;color:#2563eb}.co-al{background:#fff7ed;color:#d97706}.co-mt{background:#ecfdf5;color:#059669}.co-pdd{background:#fdf2f8;color:#db2777}.co-bd2{background:#f5f3ff;color:#7c3aed}.co-xhs{background:#fff1f2;color:#e11d48}.co-dd{background:#f0fdf4;color:#16a34a}.co-ks{background:#fff1f2;color:#f43f5e}.co-jd{background:#dbeafe;color:#1d4ed8}
+.dark .co-bd{background:#7f1d1d;color:#fca5a5}.dark .co-tx{background:#1e3a5f;color:#93c5fd}.dark .co-al{background:#78350f;color:#fbbf24}.dark .co-mt{background:#064e3b;color:#6ee7b7}
+.ni-date{font-size:10px;color:var(--text-3)}
+.ni-title{font-size:13px;font-weight:600;margin-bottom:3px;line-height:1.4}
+.ni-desc{font-size:12px;color:var(--text-2);line-height:1.4}
+.ni-src{font-size:10px;color:var(--text-3);margin-top:4px}
+.co-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.co-card{background:var(--bg);border-radius:10px;padding:12px}
+.co-head{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.co-name{font-size:14px;font-weight:700}.co-tier{font-size:10px;padding:1px 6px;border-radius:3px;font-weight:600}
+.co-body{font-size:12px;color:var(--text-2);line-height:1.5}.co-body li{margin-left:14px;margin-bottom:2px}
+.topic-row{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px}
+.topic-ico{width:18px;text-align:center}.topic-name{min-width:64px}
+.topic-bar-bg{flex:1;height:14px;background:var(--bg);border-radius:7px;overflow:hidden}
+.topic-fill{height:100%;border-radius:7px}
+.fill-r{background:linear-gradient(90deg,#ef4444,#dc2626)}.fill-o{background:linear-gradient(90deg,#f59e0b,#d97706)}.fill-pk{background:linear-gradient(90deg,#ec4899,#db2777)}.fill-g{background:linear-gradient(90deg,#10b981,#059669)}.fill-b{background:linear-gradient(90deg,#3b82f6,#2563eb)}.fill-v{background:linear-gradient(90deg,#8b5cf6,#7c3aed)}
+.topic-pct{min-width:28px;text-align:right;color:var(--text-2)}
+.footer{max-width:960px;margin:24px auto;padding:16px;text-align:center;font-size:12px;color:var(--text-3);border-top:1px solid var(--bg)}
+@media(max-width:640px){.news-grid,.co-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-inner">
+    <div class="nav-row">
+      <a class="back-link" href="../../index.html">← 返回首页</a>
+      <div class="nav-btns">
+        <a class="nav-btn" href="../2026-12/2026-12-30.html">← 前一天</a>
+        <a class="nav-btn" href="../2027-01/2027-01-01.html">后一天 →</a>
+      </div>
+    </div>
+    <div class="date-badge">🔬 2026年12月31日 · 周四</div>
+    <div class="date-sub">互联网洞察日报 · 共收录 14 条互联网相关新闻</div>
+  </div>
+</div>
+
+<div class="main">
+  <div class="card"><div class="card-head">📰 今日新闻</div><div class="card-body">
+    
+          <div class="news-grid">
+            <div class="news-cat-head">🤖 AI产品动态</div>
+            
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-hot">🔥</span><span class="ni-date"></span></div>
+              <div class="ni-title">RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线</div>
+              <div class="ni-desc">作者｜黄楠
+  编辑｜袁斯来
+  12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发</div>
+              <div class="ni-desc">文｜兰杰
+  编辑｜乔芊
+  36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。
+  据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-co co-mt">美团</span><span class="ni-date"></span></div>
+              <div class="ni-title">专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么</div>
+              <div class="ni-desc">&nbsp;
+  ���谈｜杨轩 李炤锋
+  文｜李炤锋
+  编辑｜张雨忻
+  2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">SpaceX和特斯拉据悉已无法使用Anthropic的AI模型</div>
+              <div class="ni-desc">Anthropic据悉于上月切断了SpaceX和特斯拉对其人工智能模型的访问权限。报道称，SpaceX此前曾秘密使用Anthropic的AI模型训练马斯克旗下的Grok。SpaceX员工通过个人账户使用Anthropic模型，并曾将Grok</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布</div>
+              <div class="ni-desc">玉渊谭天发表文章，美国进一步限制中国获取先进算力，会增加中国人工智能研发的难度。但从算力投入到模型最终产生价值，中间还有相当大的技术创新空间。财博士独家了解到，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">Sharon AI获9.2亿美元GPU订单</div>
+              <div class="ni-desc">Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。（财联社）</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+          </div>
+
+          <div class="news-grid">
+            <div class="news-cat-head">⚔️ 业务竞争</div>
+            
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-hot">🔥</span><span class="ni-co co-al">阿里</span><span class="ni-co co-mt">美团</span><span class="ni-co co-jd">京东</span><span class="ni-date"></span></div>
+              <div class="ni-title">美团、淘宝闪购、京东外卖发文：坚决拥护《外卖平台补贴行为规范十条》</div>
+              <div class="ni-desc">36氪获悉，12月30日，国家市场监督管理总局发布《外卖平台补贴行为规范十条》。美团、淘宝闪购、京东外卖相继发文表示，坚决拥护《外卖平台补贴行为规范十条》。</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+          </div>
+
+          <div class="news-grid">
+            <div class="news-cat-head">💰 融资/并购</div>
+            
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-hot">🔥</span><span class="ni-date"></span></div>
+              <div class="ni-title">36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台</div>
+              <div class="ni-desc">作者&nbsp;|&nbsp;乔钰杰
+  编辑&nbsp;|&nbsp;袁斯来
+  
+   本文约3500字，建议阅读9分钟&nbsp;
+  
+  硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-co co-mt">美团</span><span class="ni-date"></span></div>
+              <div class="ni-title">前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发</div>
+              <div class="ni-desc">作者｜黄楠
+  编辑｜袁斯来
+  硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发</div>
+              <div class="ni-desc">文｜王欣逸
+  编辑｜张雨忻
+  “Hengshuai, I hope you are well.”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在ICML上发表了《Preconditioned Temporal Differ</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-date"></span></div>
+              <div class="ni-title">河南：实施文旅旗舰企业培育计划，推动优质文旅企业上市</div>
+              <div class="ni-desc">36氪获悉，河南省政府印发《河南省文化和旅游发展“十五五”规划》。规划提出，建强文旅市场主体。实施文旅旗舰企业培育计划，发展具有核心竞争力的大型文旅集团，扶持新型文旅企业，打造特色小微企业，形成龙头引领、骨干支撑、基础稳固的文旅产业发展雁阵</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+          </div>
+
+          <div class="news-grid">
+            <div class="news-cat-head">🏆 行业格局</div>
+            
+            <div class="news-item">
+              <div class="ni-top"><span class="ni-hot">🔥</span><span class="ni-date"></span></div>
+              <div class="ni-title">国家广播电视总局召开微短剧繁荣发展推进会</div>
+              <div class="ni-desc">36氪获悉，12月29日，国家广播电视总局召开微短剧繁荣发展推进会。会议要求，要以更大力度、更实举措推动微短剧繁荣发展。一是持续实施“微短剧精品创作传播计划”，支持一批优质微短剧项目。各地方广电局加强项目储备、跟踪服务和政策保障，引导制作机</div>
+              <div class="ni-src">来源：36氪</div>
+            </div>
+          </div>
+  </div></div>
+
+  <div class="card"><div class="card-head">🏢 重点公司动态</div><div class="card-body"><div class="co-grid">
+        <div class="co-card">
+          <div class="co-head"><span class="co-name">美团</span><span class="co-tier co-mt">T1</span></div>
+          <div class="co-body"><ul><li>专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么</li><li>前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪…</li><li>美团、淘宝闪购、京东外卖发文：坚决拥护《外卖平台补贴行为规范十条》</li></ul></div>
+        </div>
+        <div class="co-card">
+          <div class="co-head"><span class="co-name">B站</span><span class="co-tier co-pdd">T3</span></div>
+          <div class="co-body"><ul><li>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</li></ul></div>
+        </div>
+        <div class="co-card">
+          <div class="co-head"><span class="co-name">阿里</span><span class="co-tier co-al">T1</span></div>
+          <div class="co-body"><ul><li>美团、淘宝闪购、京东外卖发文：坚决拥护《外卖平台补贴行为规范十条》</li></ul></div>
+        </div>
+        <div class="co-card">
+          <div class="co-head"><span class="co-name">京东</span><span class="co-tier co-jd">T2</span></div>
+          <div class="co-body"><ul><li>美团、淘宝闪购、京东外卖发文：坚决拥护《外卖平台补贴行为规范十条》</li></ul></div>
+        </div></div></div></div>
+
+  <div class="card"><div class="card-head">📊 话题分布</div><div class="card-body"><div class="topic-row"><span class="topic-ico">🤖</span><span class="topic-name">AI产品动态</span><div class="topic-bar-bg"><div class="topic-fill fill-o" style="width:57%"></div></div><span class="topic-pct">57%</span></div><div class="topic-row"><span class="topic-ico">⚔️</span><span class="topic-name">业务竞争</span><div class="topic-bar-bg"><div class="topic-fill fill-pk" style="width:7%"></div></div><span class="topic-pct">7%</span></div><div class="topic-row"><span class="topic-ico">💰</span><span class="topic-name">融资/并购</span><div class="topic-bar-bg"><div class="topic-fill fill-g" style="width:29%"></div></div><span class="topic-pct">29%</span></div></div></div>
+</div>
+
+<div class="footer">互联网洞察日报 · 2026-12-31 · <a href="../../index.html">返回首页</a> · <a href="https://github.com/daniel-xiaoyan/internet-insight-daily" target="_blank">GitHub</a></div>
+</body>
+</html>
